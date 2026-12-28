@@ -26,7 +26,7 @@ freetype_is_the_pinned_version :: proc(t: ^testing.T) {
 
 @(test)
 harfbuzz_is_the_pinned_version :: proc(t: ^testing.T) {
-	testing.expect_value(t, string(hb.version_string()), "15.1.0")
+	testing.expect_value(t, string(hb.version_string()), "15.2.0")
 }
 
 @(test)

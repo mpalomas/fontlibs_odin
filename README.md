@@ -3,7 +3,7 @@
 [FreeType](https://freetype.org) and [HarfBuzz](https://harfbuzz.github.io) for Odin: pinned sources, static libraries built by the scripts here, and hand-written bindings for the part of each library that text rendering needs. Only a subset of each is bound and built:
 
 - **FreeType 2.15.0:** TrueType and CFF fonts (also in OpenType and collection files), the auto-hinter, the smooth rasterizer. No zlib, PNG or other formats. About 0.5 MB.
-- **HarfBuzz 15.1.0:** the shaper (OpenType and AAT), and the raster library (outlines to A8, COLRv0 and COLRv1 color glyphs to BGRA32). No libpng, no platform shapers (CoreText, DirectWrite, ...). About 1.6 MB.
+- **HarfBuzz 15.2.0:** the shaper (OpenType and AAT), and the raster library (outlines to A8, COLRv0 and COLRv1 color glyphs to BGRA32). No libpng, no platform shapers (CoreText, DirectWrite, ...). About 1.6 MB.
 
 Used as a collection: `-collection:fontlibs=<path to this directory>`, then
 

@@ -1,4 +1,4 @@
-// Bindings for part of HarfBuzz 15.1: shaping, colour glyph queries, and the CPU raster library (outlines to
+// Bindings for part of HarfBuzz 15.2: shaping, colour glyph queries, and the CPU raster library (outlines to
 // A8, colour glyphs to BGRA32). Written by hand; tools/abi/check.sh checks the struct layouts against the C headers.
 package harfbuzz
 
